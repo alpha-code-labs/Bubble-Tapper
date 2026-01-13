@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188266000525",
+    "project_id": "bubble-tapper-7c67b",
+    "storage_bucket": "bubble-tapper-7c67b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188266000525:android:0604f830787c88dabd72c4",
+        "android_client_info": {
+          "package_name": "com.AlphaCodeLabs.BubbleTapper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmJCQaVxFp9Tyft201xntkXBX3DF0BENU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
